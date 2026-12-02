@@ -101,7 +101,7 @@ fff-kit 1.1.4: alvos de toque e tamanho mínimo do texto.
 
 ## Licença
 
-MIT — ver o ficheiro LICENSE.
+Apache-2.0 — ver o ficheiro LICENSE.
 
 ## Autor
 

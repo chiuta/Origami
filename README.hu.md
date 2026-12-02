@@ -101,7 +101,7 @@ fff-kit 1.1.4: érintési célok és minimális szövegméret.
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 ## Szerző
 
