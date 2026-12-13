@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versión:** 2.1.5 · **Última actualización:** 2026-12-13
+**Versión:** 2.2.0 · **Última actualización:** 2026-12-13
 
 Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -24,6 +24,7 @@ Verificadas en el código y en el navegador (Chromium, Playwright):
 - Visor paso a paso (diagrama SVG + texto), con botones Atrás / Adelante, barra de progreso y navegación con las flechas izquierda/derecha; Esc lo cierra.
 - El cuadro de diálogo retiene el foco (Tab / Mayús+Tab), bloquea el resto de la página mientras está abierto y devuelve el foco a la tarjeta del modelo al cerrarse.
 - «Marcar como realizado» (guardado en local, véase más abajo).
+- Enlace directo a un modelo: al abrir un modelo la dirección recibe `#m=<id>` (sin nuevas entradas en el historial); abrir esa dirección muestra el modelo de inmediato y al cerrar el visor se borra.
 - Impresión: desde el visor se imprimen todos los pasos del modelo, no solo el paso actual.
 - Cada modelo muestra su atribución (tradicional / autor conocido / «no verificado»).
 - Progreso: contador «Realizados: N de 30», filtro Todos / Por hacer / Realizados, botón «Elígeme un modelo» (elige al azar entre los no realizados del filtro actual), botón «Restablecer filtros» cuando no hay resultados.

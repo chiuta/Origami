@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.1.5 · **Zuletzt aktualisiert:** 2026-12-13
+**Version:** 2.2.0 · **Zuletzt aktualisiert:** 2026-12-13
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -24,6 +24,7 @@ Im Code und im Browser geprüft (Chromium, Playwright):
 - Schrittbetrachter (SVG-Diagramm + Text), mit den Schaltflächen Zurück / Weiter, Fortschrittsbalken und Navigation mit den Pfeiltasten links/rechts; Esc schließt ihn.
 - Der Dialog hält den Fokus (Tab / Umschalt+Tab), sperrt den Rest der Seite, solange er geöffnet ist, und gibt beim Schließen den Fokus an die Karte des Modells zurück.
 - „Als gefaltet markieren" (lokal gespeichert, siehe unten).
+- Direktlink zu einem Modell: Beim Öffnen eines Modells erhält die Adresse `#m=<id>` (ohne neue Verlaufseinträge); das Öffnen dieser Adresse zeigt das Modell sofort, und beim Schließen der Ansicht wird sie wieder geleert.
 - Drucken: Aus dem Betrachter werden alle Schritte des Modells gedruckt, nicht nur der aktuelle.
 - Jedes Modell zeigt die Zuschreibung (traditionell / bekannter Urheber / „ungeprüft").
 - Fortschritt: Zähler „Gefaltet: N von 30", Filter Alle / Zu tun / Gefaltet, Schaltfläche „Such mir ein Modell aus" (wählt zufällig unter den noch nicht gefalteten im aktuellen Filter), Schaltfläche „Filter zurücksetzen", wenn es keine Ergebnisse gibt.

@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.1.5 · **Ultima actualizare:** 2026-12-13
+**Versiune:** 2.2.0 · **Ultima actualizare:** 2026-12-13
 
 **Stare:** stabilă (2.0.1). Diagramele de pliere sunt schematice; pentru modelele avansate compară cu o diagramă publicată.
 
@@ -28,6 +28,7 @@ Verificate în cod și în browser (Chromium, Playwright):
 - Catalog de 30 de modele, filtrabil după nivel (începător / intermediar / avansat) și tip (tradițional-popular / acțiune / modular), cu căutare fără diacritice (de exemplu „palarie” găsește „Pălărie”).
 - Vizualizator pe pași (diagramă SVG + text), cu butoane Înapoi / Înainte, bară de progres și navigare cu săgețile stânga/dreapta; Esc închide.
 - Dialogul reține focusul (Tab / Shift+Tab), blochează restul paginii cât e deschis și readuce focusul pe cardul modelului la închidere.
+- Legătură directă către un model: la deschiderea unui model, adresa primește `#m=<id>` (fără intrări noi în istoric); deschiderea acelei adrese arată direct modelul, iar la închiderea vizualizatorului se curăță.
 - „Marchează ca realizat” (salvat local, vezi mai jos).
 - Printare: din vizualizator se tipăresc toți pașii modelului, nu doar pasul curent.
 - Fiecare model arată atribuirea (tradițional / autor cunoscut / „neverificat”).

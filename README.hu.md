@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.1.5 · **Utolsó frissítés:** 2026-12-13
+**Verzió:** 2.2.0 · **Utolsó frissítés:** 2026-12-13
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -24,6 +24,7 @@ Kódban és böngészőben ellenőrizve (Chromium, Playwright):
 - Lépésenkénti megjelenítő (SVG-diagram + szöveg), Vissza / Tovább gombokkal, folyamatjelzővel és a bal/jobb nyilakkal történő navigációval; az Esc bezárja.
 - A párbeszédablak megtartja a fókuszt (Tab / Shift+Tab), nyitott állapotában blokkolja az oldal többi részét, bezáráskor pedig visszaadja a fókuszt a modell kártyájának.
 - „Megjelölés elkészültként” (helyben mentve, lásd lent).
+- Közvetlen hivatkozás egy modellre: egy modell megnyitásakor a címhez `#m=<id>` kerül (új előzményt nem hoz létre); a cím megnyitása rögtön a modellt mutatja, a nézegető bezárásakor pedig törlődik.
 - Nyomtatás: a megjelenítőből a modell összes lépése kinyomtatódik, nem csak az aktuális.
 - Minden modell mutatja a származását (hagyományos / ismert szerző / „ellenőrizetlen”).
 - Haladás: „Elkészült: N a 30-ból” számláló, Mind / Teendő / Elkészült szűrő, „Válassz nekem egy modellt” gomb (véletlenszerűen választ az aktuális szűrőben még el nem készültek közül), „Szűrők visszaállítása” gomb, ha nincs találat.

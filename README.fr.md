@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version :** 2.1.5 · **Dernière mise à jour :** 2026-12-13
+**Version :** 2.2.0 · **Dernière mise à jour :** 2026-12-13
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -24,6 +24,7 @@ Vérifiées dans le code et dans le navigateur (Chromium, Playwright) :
 - Visionneuse pas à pas (diagramme SVG + texte), avec boutons Précédent / Suivant, barre de progression et navigation par les flèches gauche/droite ; Échap la ferme.
 - La boîte de dialogue retient le focus (Tab / Maj+Tab), bloque le reste de la page tant qu'elle est ouverte et rend le focus à la carte du modèle à la fermeture.
 - « Marquer comme réalisé » (enregistré localement, voir plus bas).
+- Lien direct vers un modèle : l'ouverture d'un modèle ajoute `#m=<id>` à l'adresse (sans nouvelle entrée d'historique) ; ouvrir cette adresse affiche directement le modèle, et la fermeture du visualiseur l'efface.
 - Impression : depuis la visionneuse, toutes les étapes du modèle sont imprimées, pas seulement l'étape en cours.
 - Chaque modèle indique son attribution (traditionnel / auteur connu / « non vérifié »).
 - Progression : compteur « Réalisés : N sur 30 », filtre Tous / À faire / Réalisés, bouton « Choisis-moi un modèle » (choisit au hasard parmi les modèles non réalisés du filtre courant), bouton « Réinitialiser les filtres » lorsqu'il n'y a aucun résultat.

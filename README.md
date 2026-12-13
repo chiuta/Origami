@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.1.5 · **Last updated:** 2026-12-13
+**Version:** 2.2.0 · **Last updated:** 2026-12-13
 
 **Status:** stable (2.0.1). The folding diagrams are schematic; for advanced models check against a published diagram.
 
@@ -28,6 +28,7 @@ Verified in the code and in the browser (Chromium, Playwright):
 - Step viewer (SVG diagram + text), with Back / Next buttons, a progress bar and navigation with the left/right arrows; Esc closes it.
 - The dialog traps focus (Tab / Shift+Tab), blocks the rest of the page while it is open and returns focus to the model's card on closing.
 - "Mark as done" (saved locally, see below).
+- Direct link to a model: opening a model puts `#m=<id>` in the address bar (no extra history entries); opening that address shows the model straight away, and closing the viewer clears it.
 - Printing: from the viewer all the steps of the model are printed, not just the current step.
 - Each model shows its attribution (traditional / known author / "unverified").
 - Progress: "Done: N of 30" counter, All / To do / Done filter, "Pick a model for me" button (picks at random among the not-yet-done ones in the current filter), "Reset filters" button when there are no results.

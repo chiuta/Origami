@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versione:** 2.1.5 · **Ultimo aggiornamento:** 2026-12-13
+**Versione:** 2.2.0 · **Ultimo aggiornamento:** 2026-12-13
 
 Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -24,6 +24,7 @@ Verificate nel codice e nel browser (Chromium, Playwright):
 - Visualizzatore passo per passo (diagramma SVG + testo), con pulsanti Indietro / Avanti, barra di avanzamento e navigazione con le frecce sinistra/destra; Esc lo chiude.
 - La finestra di dialogo trattiene il focus (Tab / Maiusc+Tab), blocca il resto della pagina finché è aperta e restituisce il focus alla scheda del modello alla chiusura.
 - «Segna come realizzato» (salvato in locale, vedi sotto).
+- Link diretto a un modello: aprendo un modello l'indirizzo riceve `#m=<id>` (senza nuove voci nella cronologia); aprendo quell'indirizzo il modello compare subito e alla chiusura del visualizzatore viene rimosso.
 - Stampa: dal visualizzatore si stampano tutti i passaggi del modello, non solo quello corrente.
 - Ogni modello mostra l'attribuzione (tradizionale / autore noto / «non verificato»).
 - Avanzamento: contatore «Realizzati: N su 30», filtro Tutti / Da fare / Realizzati, pulsante «Scegli un modello per me» (sceglie a caso tra quelli non ancora realizzati nel filtro corrente), pulsante «Reimposta i filtri» quando non ci sono risultati.

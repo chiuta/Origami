@@ -1,0 +1,20 @@
+// ORIGAMI 2.1.0 — legătură directă către un model (#m=<id>). Rulare: PW_ROOT=…/package.json node tests/deeplink.test.mjs
+import {launch, check, summary} from "./_lib.mjs";
+import {readFileSync} from "node:fs";
+const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+const id = (html.match(/var MODELS = \[\s*\{\s*id:\s*'([^']+)'/) || [])[1];
+check("id de model găsit în sursă", !!id, id);
+const {browser, page, st} = await launch({file: new URL("../index.html", import.meta.url).pathname});
+await page.waitForTimeout(600);
+await page.goto("file://" + new URL("../index.html", import.meta.url).pathname + "#m=" + encodeURIComponent(id)); await page.reload(); await page.waitForTimeout(700);
+check("deschis direct din #m=", await page.evaluate(() => document.getElementById("viewer-overlay").classList.contains("open")));
+check("hash-ul rămâne la deschidere", (await page.evaluate(() => location.hash)) === "#m=" + encodeURIComponent(id));
+await page.keyboard.press("Escape"); await page.waitForTimeout(300);
+check("la închidere hash-ul se curăță", (await page.evaluate(() => location.hash)) === "");
+await page.click('.model-card[data-id="' + id + '"]'); await page.waitForTimeout(300);
+check("deschiderea din card setează hash-ul", (await page.evaluate(() => location.hash)) === "#m=" + encodeURIComponent(id));
+await page.keyboard.press("Escape"); await page.waitForTimeout(200);
+await page.evaluate(() => { location.hash = "#m=inexistent"; }); await page.waitForTimeout(300);
+check("id necunoscut: nu se deschide nimic, fără erori", (await page.evaluate(() => !document.querySelector(".model-card.x"))) && st.errs.length === 0, st.errs);
+check("fără cereri de rețea", st.net.length === 0, st.net);
+await browser.close(); summary();

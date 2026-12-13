@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## 2.2.0 — 2026-12-13
+
+Legătură directă către un model (`#m=<id>`, fără intrări noi în istoric; se curăță la închidere); test nou `tests/deeplink.test.mjs`.
+
 ## 2.1.5 — 2026-12-13
 
 SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml; descrierea paginii adusă la 110–160 de caractere unde era cazul.
