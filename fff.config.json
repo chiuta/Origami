@@ -1,15 +1,26 @@
 {
-  "exceptions": [
-    {
-      "rule": "i18n-parity",
-      "reason": "Fals pozitiv: româna este limba-sursă. Textele ro (simboluri, tehnici, glosar, proveniență, hârtie, baze, modele) rămân în HTML și în datele aplicației; funcțiile tx()/tm()/lc()/lcs() întorc direct sursa pentru ro, iar I18N.ro conține doar cheile de interfață. Cele șapte limbi traduse (en, fr, it, es, pt, de, hu) sunt complete între ele."
-    }
-  ],
-  "storageKeys": [
-    "origami-done",
-    "origami-lang",
-    "origami-step",
-    "origami.srs.__decks",
-    "origami.srs.origami"
-  ]
+ "exceptions": [
+  {
+   "rule": "i18n-parity",
+   "reason": "Fals pozitiv: româna este limba-sursă. Textele ro (simboluri, tehnici, glosar, proveniență, hârtie, baze, modele) rămân în HTML și în datele aplicației; funcțiile tx()/tm()/lc()/lcs() întorc direct sursa pentru ro, iar I18N.ro conține doar cheile de interfață. Cele șapte limbi traduse (en, fr, it, es, pt, de, hu) sunt complete între ele."
+  }
+ ],
+ "storageKeys": [
+  "origami-done",
+  "origami-lang",
+  "origami-step",
+  "origami.srs.__decks",
+  "origami.srs.origami"
+ ],
+ "quality": {
+  "scores": {
+   "perf": 60,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 92
+  },
+  "date": "2026-12-18",
+  "tool": "Lighthouse 12.8.2",
+  "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+ }
 }
