@@ -18,8 +18,8 @@
     "origami.srs.__decks",
     "origami.srs.origami"
   ],
-  "sizeBytes": 1207761,
-  "sha256": "0c67083715005c8198f371a47bd407440c9cc4bd95e07861a6dc169cacbe06af",
+  "sizeBytes": 1209376,
+  "sha256": "23b281cdcbc75d1e17d22e73c5537b3c5da9edf6821c8580b65e29ec9dd047d2",
   "csp": {
     "present": true,
     "directives": {
