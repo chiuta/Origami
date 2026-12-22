@@ -18,13 +18,13 @@
     "origami.srs.__decks",
     "origami.srs.origami"
   ],
-  "sizeBytes": 1209376,
-  "sha256": "23b281cdcbc75d1e17d22e73c5537b3c5da9edf6821c8580b65e29ec9dd047d2",
+  "sizeBytes": 1211814,
+  "sha256": "61c1b1ebfb65c476fe3fb93b866cf72b771a892157a09212939d0735a8288515",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×6",
+      "script-src": "sha256×7",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "base-uri": "'none'",
