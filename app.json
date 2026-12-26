@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "origami",
   "name": "ORIGAMI — Arta plierii hârtiei",
-  "version": "2.1.5",
-  "updated": "2026-12-13",
+  "version": "2.2.0",
+  "updated": "2026-12-26",
   "description": "Ghid offline de origami: simboluri de pliere, baze fundamentale și modele pas cu pas, de la începător la avansat.",
   "egress": [],
   "permissions": [
@@ -18,8 +18,8 @@
     "origami.srs.__decks",
     "origami.srs.origami"
   ],
-  "sizeBytes": 1218129,
-  "sha256": "fc860523d4c6d2bbb0732727c672a929c8af124af369c8db356617916d0b4f2d",
+  "sizeBytes": 1218808,
+  "sha256": "af12c26d64082f921a5491a9c32c5939fbfb10d09d2c17dc3f5faceff5a117c6",
   "csp": {
     "present": true,
     "directives": {
